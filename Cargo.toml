@@ -1,0 +1,19 @@
+[package]
+name = "mod-tellus"
+version = "0.7.1"
+edition = "2024"
+license = "LGPL-3.0-only"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+# The pinned SDK's API crate; the launcher builds against its own copy of the same build.
+horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
+image-webp = "=0.2.5"
+miniz_oxide = "=0.8.9"
+serde_json = "=1.0.157"
+# HTTPS through the system: Schannel on Windows. rustls would bring ring into the lock, which the
+# launcher refuses beside the game's own.
+ureq = { version = "=3.6.0", default-features = false, features = ["native-tls-no-default"] }

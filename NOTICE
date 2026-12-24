@@ -1,0 +1,26 @@
+Tellus for Horizon is a port of Tellus to Horizon.
+
+Original authors: Yucareux and the Tellus contributors
+Original project: https://github.com/Yucareux/Tellus (https://modrinth.com/mod/tellus)
+Original licence: LGPL-3.0, reproduced in LICENSE; this port has the same licence
+
+Taken from the original: its climate raster, its land cover and climate to biome table, its world
+preset and dimension type files, and its documentation for behaviour. No code was copied.
+Written without reading or decompiling the original's code.
+
+The original authors did not make this port and do not support it.
+
+Data
+- Climate map: Beck, H.E., Zimmermann, N.E., McVicar, T.R. et al. (2018), Present and future
+  Koppen-Geiger climate classification maps at 1-km resolution, Scientific Data,
+  doi:10.1038/sdata.2018.214. CC BY 4.0. Repacked, values unchanged.
+Downloaded while playing, not included:
+- Terrain: (c) Mapterhorn, https://mapterhorn.com/attribution
+- Sea floor: (c) Open Waters, https://openwaters.io/charts/seascape#license. CC BY 4.0.
+- Land cover: (c) ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021)
+  processed by ESA WorldCover consortium. CC BY 4.0.
+- Place search: (c) OpenStreetMap contributors, ODbL, through Nominatim.
+- Weather: Open-Meteo.com. CC BY 4.0.
+
+Buildings and roads, downloaded while playing: (c) Overture Maps Foundation and (c) OpenStreetMap contributors, ODbL.
+https://docs.overturemaps.org/attribution/

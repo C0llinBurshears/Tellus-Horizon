@@ -1,0 +1,125 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": {
+        "ambient_light": 0.0,
+        "attributes": {
+          "minecraft:audio/ambient_sounds": {
+            "mood": {
+              "block_search_extent": 8,
+              "offset": 2.0,
+              "sound": "minecraft:ambient.cave",
+              "tick_delay": 6000
+            }
+          },
+          "minecraft:audio/background_music": {
+            "creative": {
+              "max_delay": 24000,
+              "min_delay": 12000,
+              "sound": "minecraft:music.creative"
+            },
+            "default": {
+              "max_delay": 24000,
+              "min_delay": 12000,
+              "sound": "minecraft:music.game"
+            }
+          },
+          "minecraft:gameplay/bed_rule": {
+            "can_set_spawn": "always",
+            "can_sleep": "when_dark",
+            "error_message": {
+              "translate": "block.minecraft.bed.no_sleep"
+            }
+          },
+          "minecraft:gameplay/nether_portal_spawns_piglin": true,
+          "minecraft:gameplay/respawn_anchor_works": false,
+          "minecraft:visual/cloud_color": "#ccffffff",
+          "minecraft:visual/cloud_height": 192.33,
+          "minecraft:visual/fog_color": "#c0d8ff",
+          "minecraft:visual/sky_color": "#78a7ff",
+          "minecraft:gameplay/straw_bed_rule": {
+            "can_set_spawn": "never",
+            "can_sleep": "when_dark",
+            "destroy_on_leave": true,
+            "error_message": {
+              "translate": "block.minecraft.bed.no_sleep"
+            }
+          },
+          "minecraft:visual/ambient_light_color": "#0a0a0a"
+        },
+        "coordinate_scale": 1.0,
+        "default_clock": "minecraft:overworld",
+        "has_ceiling": false,
+        "has_ender_dragon_fight": false,
+        "has_skylight": true,
+        "height": 2544,
+        "infiniburn": "#minecraft:infiniburn_overworld",
+        "logical_height": 2544,
+        "min_y": -512,
+        "monster_spawn_block_light_limit": 0,
+        "monster_spawn_light_level": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 7,
+          "min_inclusive": 0
+        },
+        "timelines": "#minecraft:in_overworld"
+      },
+      "generator": {
+        "type": "tellus:earth_1",
+        "settings": {
+          "sea_level": 63,
+          "default_block": "minecraft:stone",
+          "default_fluid": "minecraft:water",
+          "legacy_random_source": false,
+          "disable_mob_generation": false,
+          "noise": {
+            "min_y": -512,
+            "height": 2544
+          },
+          "noise_router": {
+            "temperature": 0.0,
+            "vegetation": 0.0,
+            "continents": 0.0,
+            "erosion": 0.0,
+            "depth": 0.0,
+            "ridges": 0.0,
+            "chunk_surface_level": 64.0,
+            "final_density": {
+              "type": "minecraft:gradient",
+              "axis": "y",
+              "from_coordinate": 63,
+              "to_coordinate": 65,
+              "from_value": 1.0,
+              "to_value": -1.0
+            }
+          },
+          "material_rule": "minecraft:overworld"
+        },
+        "biome_source": {
+          "type": "tellus:earth_1"
+        }
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        },
+        "settings": "minecraft:end"
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        },
+        "settings": "minecraft:nether"
+      }
+    }
+  }
+}
